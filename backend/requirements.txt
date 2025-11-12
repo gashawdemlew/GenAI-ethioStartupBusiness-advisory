@@ -1,0 +1,98 @@
+# fastapi==0.104.1
+# uvicorn[standard]==0.24.0
+# python-multipart==0.0.6
+# sqlalchemy==2.0.23
+# psycopg2-binary==2.9.9
+# alembic==1.12.1
+# python-jose[cryptography]==3.3.0
+# passlib[bcrypt]==1.7.4
+# python-dotenv==1.0.0
+# pydantic==2.5.0
+# pandas==2.1.3
+
+# langchain==0.0.350
+# langchain-community==0.0.38
+# langchain-chroma==0.1.2
+# langchain-groq==0.1.6
+# langchain-google-genai==1.0.8
+
+# sentence-transformers==2.2.2
+# chromadb==0.4.18
+# watchdog==3.0.0
+# PyPDF2==3.0.1
+# python-docx==1.1.0
+# crewai==0.28.8
+
+# Core FastAPI and web framework
+fastapi==0.115.12
+uvicorn==0.34.0
+starlette==0.46.1
+python-multipart==0.0.20
+
+# Database
+sqlalchemy==2.0.40
+alembic==1.15.2
+asyncpg==0.30.0
+psycopg2-binary==2.9.10
+
+# Authentication & Security
+bcrypt==4.1.3
+passlib[bcrypt]==1.7.4
+python-jose[cryptography]==3.4.0
+python-dotenv==1.1.0
+
+# HTTP clients
+httpx==0.28.1
+requests==2.32.3
+requests-toolbelt==1.0.0
+
+# Configuration & utilities
+environs==14.1.1
+pydantic==2.11.1
+pydantic-settings==2.8.1
+click==8.1.8
+watchdog
+backoff
+tqdm
+
+# Data processing
+pandas
+numpy
+scipy
+scikit-learn
+pillow==11.1.0
+
+# ML & AI
+torch
+transformers
+sentence-transformers
+accelerate
+huggingface-hub
+tiktoken
+
+# LangChain ecosystem
+langchain
+langchain-core
+langchain-groq
+langchain-text-splitters
+langchain-community
+langchain-chroma
+langchain-google-genai
+langsmith
+crewai
+
+# Vector databases
+chromadb
+
+# Document processing
+beautifulsoup4==4.13.3
+lxml==5.3.2
+PyPDF2==3.0.1
+python-docx==1.1.2
+
+# Groq API
+groq==0.22.0
+
+email_validator==2.2.0
+
+pypdf
